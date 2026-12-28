@@ -66,7 +66,7 @@
 <header>
 <h1>Verba privacy policy</h1>
 <p>Verba is a Chrome extension for learning French. This describes exactly what it stores and what it sends, based on an audit of Verba's source code. If you find anything here that the code does not do, it is a bug in this document; please report it.</p>
-<p class="updated">Last updated: 2026-12-22. On 2026-12-21 the Genius cover-art row and the sentences about it in the short version and the permissions section were checked against the source at version 2.4.0, and the lookup, lyrics, Claude, Anki and Google speech rows, the Chrome-access paragraph, "Pages you browse", read-aloud, speech recognition and the first-name notes against the source at version 2.3.0. On 2026-12-22 the class-pilot section was checked against the 2.5.0 code on main (commit acc6f75). The rest was last reviewed on 2026-10-08, against version 2.2.0.</p>
+<p class="updated">Last updated: 2026-12-27, when the Chrome Web Store Limited Use section was added. On 2026-12-21 the Genius cover-art row and the sentences about it in the short version and the permissions section were checked against the source at version 2.4.0, and the lookup, lyrics, Claude, Anki and Google speech rows, the Chrome-access paragraph, "Pages you browse", read-aloud, speech recognition and the first-name notes against the source at version 2.3.0. On 2026-12-22 the class-pilot section was checked against the 2.5.0 code on main (commit acc6f75). The rest was last reviewed on 2026-10-08, against version 2.2.0.</p>
 </header>
 <main>
 <h2>The short version</h2>
@@ -172,6 +172,8 @@
 <li>Restoring a backup in "replace" mode also clears everything first.</li>
 </ul>
 <p>There is deliberately no "delete my data" request to send to Verba, because Verba holds your data nowhere but your own computer. What a service received from a request (the dictionaries, Anthropic, LRCLIB, Genius, Google's speech services) is covered by that service's own policy.</p>
+<h2>Chrome Web Store Limited Use</h2>
+<p>Verba's use of information received from Google APIs, and of all user data it handles, will adhere to the <a href="https://developer.chrome.com/docs/webstore/program-policies/">Chrome Web Store User Data Policy</a>, including the Limited Use requirements. Verba uses this data only to provide its single purpose, helping you learn French vocabulary. It does not sell it, use it for advertising, or use it for credit or lending decisions.</p>
 <h2>Children</h2>
 <p>Verba is a language-learning tool with no account and no social features. It collects nothing about who is using it beyond the first name you optionally type into the welcome tour or the popup, which is stored on your device. That name leaves your device in two cases (see the table above): if you use Write with Claude and your own API key, it is part of every request sent to Anthropic; and if you press "Hear it" on a Write message that contains it while an online voice is in use, Chrome sends that message to Google to read it aloud. The name or initials you give for a progress file (from version 2.5.0) go into that file, which reaches your teacher only when you send it yourself.</p>
 <h2>Changes</h2>
